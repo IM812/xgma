@@ -1,6 +1,10 @@
 import type { Article } from './generate-article'
+import { articleTextsA } from './article-texts-more-a'
+import { articleTextsB } from './article-texts-more-b'
 
 export const articleTexts: Record<string, Article> = {
+  ...articleTextsA,
+  ...articleTextsB,
   'elektropogruzchik-xg958ev': {
     generatedAt: '2026-11-02T09:00:00.000Z',
     lead: 'XG958EV — электрическая версия 5-тонного фронтального погрузчика XGMA. Он работает тише, не выбрасывает выхлоп и обходится дешевле в ежедневной эксплуатации, но подходит не для каждой площадки. Разберём, где электропогрузчик окупается, а где лучше остаться на дизельном XG958H.',
